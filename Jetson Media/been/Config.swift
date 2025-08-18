@@ -6,7 +6,7 @@ final class Config {
     static let shared = Config()
     
     // 服务器主机地址（HOST）
-    private let host = "http://jm.rbq.college"
+    private let host = "https://jm.rbq.college"
     
     // 私有初始化方法，防止外部创建实例
     private init() {}
